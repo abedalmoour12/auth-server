@@ -1,0 +1,12 @@
+{
+  "name": "unlock-auth-server",
+  "version": "1.0.0",
+  "description": "Auth Server for Tools",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
